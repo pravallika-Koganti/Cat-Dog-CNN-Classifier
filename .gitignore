@@ -1,0 +1,30 @@
+# Virtual Environment
+.venv/
+venv/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Dataset files
+dataset/raw/
+dataset/processed/
+dataset/processed_clean/
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# IDE files
+.vscode/
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
+
+dataset/*.zip
+
+dataset/*.zip
+
+.git_backup/
